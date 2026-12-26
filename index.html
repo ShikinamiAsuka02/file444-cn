@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>灵视异闻 FILE444 间隙的侵灵相机 · 简体中文汉化补丁</title>
+<style>
+  :root { --bg: #0f1115; --card: #191c23; --line: #2a2f3a; --text: #e8eaf0; --muted: #9aa3b2; --accent: #ff5a3c; --accent2: #ffb43c; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.75 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 60px; }
+  h1 { font-size: 24px; line-height: 1.35; margin: 8px 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 18px 16px; margin: 14px 0; }
+  h2 { font-size: 17px; margin: 0 0 10px; }
+  .btn { display: block; text-align: center; background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #1a1000; font-weight: 700; font-size: 18px; text-decoration: none; padding: 14px 16px; border-radius: 12px; margin: 10px 0 4px; }
+  .btn:active { opacity: .85; }
+  .small { font-size: 13px; color: var(--muted); }
+  ul, ol { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  code { background: #232733; padding: 1px 6px; border-radius: 5px; font-size: 13px; }
+  p a { color: #ffb43c; }
+  .tag { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; font-size: 12px; color: var(--muted); margin-right: 6px; }
+  .ok { color: #7ee08a; }
+  .warn { color: #ffcc66; }
+  footer { color: var(--muted); font-size: 12px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>《灵视异闻 FILE444 间隙的侵灵相机》<br>非官方简体中文汉化补丁</h1>
+  <p class="sub">非官方粉丝自制 · 只汉化显示内容 · 不影响谜题判定 · v1.1.17</p>
+
+  <div class="card">
+    <span class="tag">油猴脚本</span><span class="tag">移动端可用</span><span class="tag">随时可切回日文</span>
+    <a class="btn" href="./file444-cn.user.js">安装汉化补丁（.user.js）</a>
+    <p class="small">需要先安装 Tampermonkey（安卓）或 Userscripts（iOS）。点上面的按钮后会自动弹出安装页，点「安装」即可。</p>
+  </div>
+
+  <div class="card">
+    <h2>安卓 APK（免装脚本管理器）</h2>
+    <a class="btn" href="./file444-hanhua.apk">下载安卓 APK（约 1.2 MB）</a>
+    <p class="small">安装后打开即用，补丁已内置；需在系统设置里允许「安装未知来源应用」。仅支持 Android 8.0 及以上；需要网络与相机权限（相机只用于 AR 相机，拒绝后普通聊天仍可看）。APK 图标为自绘，应用名显示为「444汉化（非官方）」，不使用官方主视觉。已知的安达原故乡村设施页会在补丁内以中文阅读层打开，其余外部网站交给系统浏览器；D4-message 聊天需要能访问 Firebase 的网络环境，未收录文本保留日文，不调用机翻。卡关时可从密码弹窗的链接进入已汉化的官方调查指南。</p>
+  </div>
+
+  <div class="card">
+    <h2>Android（Firefox）</h2>
+    <ol>
+      <li>在 Firefox 中安装 <b>Tampermonkey</b> 扩展。</li>
+      <li>打开本页面，点「安装汉化补丁」。</li>
+      <li>从 <span class="ok">山田の旅記録</span> 或 <span class="ok">D4-message</span> 入口打开游戏，页面右下角会出现 <code>中</code> 按钮。</li>
+    </ol>
+    <h2 style="margin-top:16px">iPhone（Safari）</h2>
+    <ol>
+      <li>在 App Store 安装 <b>Userscripts</b>，并在 Safari 设置 → 扩展 中启用它。</li>
+      <li>用 Safari 打开本页面，点「安装汉化补丁」。</li>
+      <li>按提示允许 Userscripts 访问本页面后安装脚本。</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>游戏入口与官方指南</h2>
+    <p><a href="https://www.daiyonkyokai.net/bps/tale/yama-no-homepage/" target="_blank" rel="noopener">山田の旅記録（官方游戏入口）</a></p>
+    <p><a href="https://www.daiyonkyokai.net/bps/guide/hg7yftsfbgb2/" target="_blank" rel="noopener">BPS 调查指南 / case mark.022（官方提示与答案，本补丁已汉化）</a></p>
+    <p class="small">遇到密码或自由作答卡关时，直接看第二项；答案处标了「日文输入」。</p>
+  </div>
+
+  <div class="card">
+    <h2>补丁做了什么</h2>
+    <ul>
+      <li>游戏内 <b>883 条对话</b>、界面文字、山田主页 11 个页面的正文 → 简体中文（全量精修）。</li>
+      <li><b>官方 BPS 调查指南页</b>（全部提示与答案）→ 简体中文，共 340 条文本；答案处用「日文输入：…」标出，照着输入即可。密码弹窗也会提示用日文原名输入并给出直达链接。</li>
+      <li>聊天页停用 Google 机翻、移除「中/日」按钮：固定台词（含向导开篇分支）显示人工译文；未收录文本保留日文原文；自己发的消息保持原样；带链接、图片、附件或 PDF 入口的气泡保留原结构，避免丢功能。</li>
+      <li>固定文本（对话、界面、AR、PDF、指南）为 AI 翻译后由制作者多次精修校对；聊天页不再有「词典查不到就走机翻」的回退。</li>
+      <li><b>未收录的外部网站 / 搜索结果仍无法保证翻译质量</b>；目前只对已知的安达原故乡村设施页做了中文快照，其他外站请用浏览器翻译，搜索关键词仍需使用日文原名。</li>
+      <li><b>19 张带字的图片</b>（12 张页面标题/菜单图、logo、5 张表情贴图、1 张礼物截图）→ 中文版，已内嵌在脚本里。</li>
+      <li>4 份 PDF 资料（シンタイ资料 / 报告书 / Kumon's memo / 受害者信息）→ 点开时弹出中文译文，可一键对照日文原版。</li>
+      <li>人名、地名、组织名也统一汉化；聊天页右上角的「名词」按钮可打开中 ← 日名词对照表（可搜索），方便把日文原名拿去搜索。</li>
+      <li><b>「玩法」按钮</b>（与「名词」同一行）：打开不剧透的流程说明，告诉你从哪开始、卡住时去哪看、搜索和存档要注意什么；面板底部直达已汉化的官方调查指南。</li>
+      <li>谜题答案、输入框内容、<code>judgeJev</code> 判定、URL 一跳都不动。</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>切换与卸载</h2>
+    <ul>
+      <li>「中/日」圆按钮只出现在山田主页、官方指南等页面；<b>聊天页没有该按钮</b>：固定台词显示中文，未收录文本保留日文。</li>
+      <li>在 Tampermonkey / Userscripts 管理页里禁用或删除脚本即可完全卸载。</li>
+      <li>补丁只读取页面内容做替换，不收集、不上传任何数据；聊天页已停用 Google 机翻，不会再把气泡里的日文发出去。旧版本缓存的机翻结果也不会在聊天页显示。</li>
+    </ul>
+  </div>
+
+  <p class="small">如果安装后某处还是日文（或出现乱码 / 逻辑问题），把页面地址和截图发给我，我会在下一版修正。</p>
+
+  <footer>非官方汉化 · 与 SQUARE ENIX / 第四境界 / D4KK 无关 · 游戏内容版权归原作者所有</footer>
+</div>
+</body>
+</html>
